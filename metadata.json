@@ -1,0 +1,6 @@
+{
+  "name": "OXIDE // Survival",
+  "description": "Cross-platform 3D multiplayer survival game with persistent base building, crafting, dynamic day-night cycle, dedicated server browser, anti-cheat, and real-time ops analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
